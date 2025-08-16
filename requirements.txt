@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+pydantic
+langchain-community
+langchain-groq
+groq
+python-multipart
+gtts
